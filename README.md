@@ -28,6 +28,9 @@ This project replicates the UI/UX of a logistics and freight service website wit
 ---
 
 ## 📂 Project Setup
-1. Clone the repository  
+ Clone the repository  
    ```bash
    git clone https://github.com/laibaasghar123/carrier-clone-website
+---
+## Author
+Developed by Laiba Asghar
